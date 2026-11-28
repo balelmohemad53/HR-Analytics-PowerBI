@@ -1,35 +1,47 @@
 # 📊 HR Analytics Dashboard
 
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Data Analysis](https://img.shields.io/badge/Data%20Analysis-Dashboard-blue?style=for-the-badge)
-![HR Metrics](https://img.shields.io/badge/Domain-Human%20Resources-success?style=for-the-badge)
+An interactive Power BI dashboard that analyzes employee attrition across departments, salary slabs, job roles, age groups and experience levels.
 
-An advanced, interactive **HR Analytics Dashboard** designed to transform complex workforce data into actionable insights. This project tracks core human resources metrics, employee retention, and attrition patterns across various departments and job roles.
+## 📸 Dashboard Preview
 
----
+![HR Analytics Dashboard](dashboard.png)
 
-## 🌟 Key Performance Indicators (KPIs) & Metrics
-- **Total Employees & Active Workforce:** Real-time tracking of overall headcount (1.41K+ employees).
-- **Attrition Analysis:** Comprehensive monitoring of total attrition count (231) and overall attrition rate (16.3%).
-- **Demographics:** Age group distributions, gender ratios, and average employee age (36.94 years).
-- **Experience & Salary Impact:** Correlation analysis between employee tenure, salary slabs (LPA), and job satisfaction levels.
+## 📌 Key Metrics
 
----
+| Metric | Value |
+|---|---|
+| Total Employees | 1,417 |
+| Active Employees | 1,186 |
+| Attrition Count | 231 |
+| Attrition Rate | 16.3% |
+| Average Age | 36.94 |
+| Average Experience | 7.04 years |
 
-## 🛠️ Dashboard Sections & Visuals
-- **Department Breakdown:** Visual charts depicting headcount and attrition rates across Operations, Administration, Sales, IT, Marketing, HR, and Finance.
-- **Salary Slab Analysis:** Evaluating attrition trends across different salary brackets.
-- **Job Role & Satisfaction Matrix:** Cross-tabulation mapping specific job roles against satisfaction scores.
-- **Attrition Trend by Experience:** Line charts highlighting critical attrition windows based on years of experience.
+## 🔎 Key Insights
 
----
+1. **Sales has the highest attrition rate:** 52 of 207 employees left (about 25%), compared to 8% in Operations (43 of 512).
+2. **Administration loses the most people:** 84 of the 231 leavers (36%), a rate of about 21%.
+3. **Attrition is highest at the start of a career:** the sharpest peak is among employees with 0 years of experience (40 leavers), with smaller peaks around 6 and 10 years.
+4. **The highest salary slab has the highest rate:** 48 of 243 employees in the 10+ LPA slab left (about 20%), versus 14% to 17% in the other slabs.
+5. **Gender split among leavers:** 146 men (63.2%) and 85 women (36.8%).
+6. **Job satisfaction:** 64 of the 231 leavers rated satisfaction 1 (the lowest score). Laboratory Technicians are the largest group of leavers (59).
 
-## 🚀 Tools & Technologies
-- **Microsoft Power BI:** Data modeling, DAX measures, Power Query, and interactive visualizations.
-- **Data UI/UX:** Custom dark-themed layout optimized for executive decision-making.
+*Rates in points 1, 2 and 4 are calculated from the dashboard figures (leavers divided by department or slab headcount).*
 
----
+## ✨ Dashboard Sections
 
-## 👨‍💻 Author
-**Belal Mohamed**  
-- AI & Data Science Student | Data Analyst & Business Intelligence Enthusiast
+- KPI cards: headcount, attrition, average age and experience
+- Attrition by department, salary slab, gender and job role
+- Job role vs job satisfaction matrix
+- Attrition trend by years of experience
+- Age group distribution and department-wise employee count
+- Interactive filters by department and age group
+
+## 🛠️ Tools
+
+- Microsoft Power BI (data modeling, DAX, Power Query, visuals)
+
+## 📂 Files
+
+- `HR-Analytics-Dashboard.pbix`: the Power BI project file
+- `dashboard.png`: dashboard screenshot
