@@ -4,8 +4,7 @@ An interactive Power BI dashboard that analyzes employee attrition across depart
 
 ## 📸 Dashboard Preview
 
-![HR Analytics Dashboard](dashboard.png .jpeg)
-
+![HR Analytics Dashboard](dashboard.png%20.jpeg)
 ## 📌 Key Metrics
 
 | Metric | Value |
